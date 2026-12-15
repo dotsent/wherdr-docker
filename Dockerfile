@@ -1,5 +1,5 @@
 FROM node:24.22.3-bookworm-slim AS build
-ARG WHERDR_VERSION=v3.2.3
+ARG WHERDR_VERSION=v3.2.4
 WORKDIR /src/wherdr
 
 RUN apt-get update \
